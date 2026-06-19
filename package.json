@@ -1,0 +1,13 @@
+{
+  "name": "the-impossible-project",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A project that provably cannot exist per Gödel and Turing",
+  "scripts": {
+    "build": "gcc -o impossible impossible.c -std=c99 -Wall -Wextra -pedantic -O999 2>&1 || echo 'Build failed: program cannot exist'",
+    "start": "./impossible 2>&1 || echo 'Program cannot reach this line because it cannot exist'",
+    "test": "echo 'Tests cannot be written for a program that does not exist' && exit 1",
+    "paradox": "bash chaos.sh",
+    "proof": "pdflatex proof.tex || echo 'The proof cannot be typeset because it proves its own non-existence'"
+  }
+}

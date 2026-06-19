@@ -1,0 +1,7 @@
+# This repository does not exist. Therefore .gitignore is meaningless.
+# But if it DID exist, these files would be ignored:
+*.o
+impossible
+*.log
+*.aux
+*.pdf
